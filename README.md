@@ -1,16 +1,55 @@
-## Hi there 👋
+# Hi 👋, I'm Shivansh Usrate
 
-<!--
-**shivanshusrate/shivanshusrate** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 About Me
+- 🎓 B.Tech Student
+- 💻 Web Developer & IoT Enthusiast
+- 🤖 Learning AI and Embedded Systems
+- 🔧 Interested in Raspberry Pi, ESP32 & Smart Systems
+  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack
+
+### Languages
+- C
+- C++
+- Python
+- JavaScript
+
+### Web Development
+- HTML
+- CSS
+- React
+- Node.js
+
+### IoT & Hardware
+- Arduino
+- ESP32
+- Raspberry Pi
+
+### Tools
+- Git
+- GitHub
+- VS Code
+- Figma
+
+---
+
+## 📌 Projects
+
+
+---
+
+## 📈 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=shivanshusrate&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=shivanshusrate&layout=compact&theme=tokyonight)
+
+---
+
+## 🌐 Connect With Me
+
+-
+- Email: skusrate@gmail.com
