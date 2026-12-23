@@ -1,16 +1,34 @@
-# Shivansh Usrate
+![Shivansh Usrate | Software Engineering & IoT | Python, Java, REST APIs](./profile-banner.svg)
 
-I’m a B.Tech student in Internet of Things at Madhav Institute of Technology and Science, Gwalior (expected 2027). I’m looking for entry-level software engineering opportunities. My strongest language is **Python**, including object-oriented programming, followed by **Java**.
+## About me
 
-## Python portfolio
+Final-year B.Tech student in Internet of Things at **MITS, Gwalior (2027)**. I enjoy working with Python, Java, web applications and connected devices. Currently strengthening my data structures and algorithms fundamentals.
 
-| Project | What it does |
-| --- | --- |
-| [Invoice Reconciler](https://github.com/shivanshusrate/invoice-reconciler) | Reconciles invoice and payment CSVs and reports overdue balances, unapplied credits, and unmatched payments. |
-| [IoT Sensor Alerts](https://github.com/shivanshusrate/iot-sensor-alerts) | Reads sensor data from CSV and opens or resolves alerts based on configurable thresholds. |
-| [AI Attendance System](https://github.com/shivanshusrate/AI-Attendance-System) | An attendance project using Python and OpenCV. |
-| [AI Résumé Analyzer](https://github.com/shivanshusrate/AI-Resume-Analyzer) | A résumé analysis project using Python and Streamlit. |
+**Open to entry-level software engineering opportunities, preferably remote in India.**
 
-The invoice and IoT tools are portfolio demos with synthetic data, setup instructions, and tests.
+## Tech stack
+
+| Languages | Web & tools | Connected devices |
+| :--- | :--- | :--- |
+| `Python (OOP)` · `Java` · `JavaScript` | `REST APIs` · `HTML` · `CSS` · `Git` · `Postman` | `Arduino` · `ESP8266` · `MQTT` · `Node-RED` |
+
+## Project showcase
+
+| Project | What to explore | Stack |
+| :--- | :--- | :--- |
+| [Invoice Reconciler](https://github.com/shivanshusrate/invoice-reconciler) | CSV reconciliation, overdue balances and payment discrepancies | Python · CLI · Tests |
+| [IoT Sensor Alerts](https://github.com/shivanshusrate/iot-sensor-alerts) | Configurable thresholds and sensor alert lifecycle | Python · IoT · Tests |
+| [AI Attendance System](https://github.com/shivanshusrate/AI-Attendance-System) | Attendance system using computer vision | Python · OpenCV |
+| [AI Resume Analyzer](https://github.com/shivanshusrate/AI-Resume-Analyzer) | Resume analysis application | Python · Streamlit |
+
+The invoice reconciler and sensor alert tools are AI-assisted portfolio demos with synthetic data, setup instructions and tests.
+
+## Currently learning
+
+- Data structures and algorithms
+- Python object-oriented programming and clean code
+- REST APIs and practical software development
+
+## Connect
 
 [LinkedIn](https://www.linkedin.com/in/shivansh-usrate-743251457/)
