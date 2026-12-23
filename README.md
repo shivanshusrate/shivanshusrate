@@ -32,3 +32,8 @@ The invoice reconciler and sensor alert tools are AI-assisted portfolio demos wi
 ## Connect
 
 [LinkedIn](https://www.linkedin.com/in/shivansh-usrate-743251457/)
+
+
+## Developer quest
+
+![Animated pixel robot exploring Python, Java, REST APIs and IoT checkpoints](./developer-quest.svg)
