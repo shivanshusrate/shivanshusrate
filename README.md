@@ -37,3 +37,8 @@ The invoice reconciler and sensor alert tools are AI-assisted portfolio demos wi
 ## Developer quest
 
 ![Animated pixel robot exploring Python, Java, REST APIs and IoT checkpoints](./developer-quest.svg)
+
+
+## Build mission
+
+![Animated pixel spaceship exploring design, code, test and ship](./build-mission.svg)
