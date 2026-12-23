@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="214" viewBox="0 0 850 214" role="img" aria-labelledby="title desc">
+  <title id="title">Shivansh Usrate | Software Engineering and IoT</title>
+  <desc id="desc">Dark navy banner with teal circuit traces and a gently animated signal. Python, Java and REST APIs.</desc>
+  <defs>
+    <linearGradient id="base" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101e32"/><stop offset="1" stop-color="#17394c"/></linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1" fill="#80d8d0" opacity=".12"/></pattern>
+    <linearGradient id="signal"><stop stop-color="#48cfcb" stop-opacity="0"/><stop offset=".6" stop-color="#48cfcb"/><stop offset="1" stop-color="#c3ffed"/></linearGradient>
+    <clipPath id="round"><rect width="850" height="214" rx="17"/></clipPath>
+  </defs>
+  <g clip-path="url(#round)">
+    <rect width="850" height="214" fill="url(#base)"/>
+    <rect width="850" height="214" fill="url(#dots)"/>
+    <g stroke="#428b91" stroke-width="1.2" fill="none" opacity=".65">
+      <path d="M560 214 L560 160 L641 79 H850"/><path d="M583 214 V169 L665 87 H850"/><path d="M609 214 V178 L692 95 H850"/><path d="M635 214 V187 L718 104 H850"/>
+      <path d="M662 214 V196 L746 112 H850"/><path d="M689 214 V206 L772 123 H850"/>
+    </g>
+    <g fill="#7ce1d5" opacity=".8"><circle cx="641" cy="79" r="3.5"/><circle cx="665" cy="87" r="3.5"/><circle cx="692" cy="95" r="3.5"/><circle cx="718" cy="104" r="3.5"/><circle cx="746" cy="112" r="3.5"/><circle cx="772" cy="123" r="3.5"/></g>
+    <g font-family="Arial, Helvetica, sans-serif">
+      <text x="34" y="43" fill="#8de5dc" font-size="12" font-weight="700" letter-spacing="2.1">DEVELOPER PORTFOLIO</text>
+      <text x="32" y="102" font-size="43" font-weight="700" fill="#f0f7ff">Shivansh Usrate</text>
+      <text x="34" y="137" font-size="21" fill="#d0e5ef">Software Engineering &amp; IoT</text>
+      <text x="34" y="170" font-size="15" font-weight="700" fill="#81e5d8">Python  /  Java  /  REST APIs</text>
+    </g>
+    <g fill="#c3ffed">
+      <circle r="3.3" opacity=".9"><animateMotion dur="5.8s" path="M560 214 L560 160 L641 79 H850" repeatCount="indefinite"/></circle>
+      <circle r="2.7" opacity=".8"><animateMotion dur="7s" begin="1s" path="M689 214 V206 L772 123 H850" repeatCount="indefinite"/></circle>
+      <circle r="2.5" opacity=".75"><animateMotion dur="6.8s" begin="2.4s" path="M609 214 V178 L692 95 H850" repeatCount="indefinite"/></circle>
+    </g>
+    <rect x="34" y="183" width="260" height="2" rx="1" fill="#355c6a"/>
+    <rect x="34" y="183" width="58" height="2" rx="1" fill="url(#signal)">
+      <animate attributeName="x" values="34;236;34" dur="6s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>
