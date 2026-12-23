@@ -41,4 +41,4 @@ The invoice reconciler and sensor alert tools are AI-assisted portfolio demos wi
 
 ## Build mission
 
-![Animated pixel spaceship exploring design, code, test and ship](./build-mission.svg)
+![Animated pixel spaceship exploring design, code, test and ship](./neon-build-mission.svg)
